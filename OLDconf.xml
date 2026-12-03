@@ -1,0 +1,1260 @@
+<?xml version="1.0"?>
+<DslCpeConfig>
+  <InternetGatewayDevice>
+    <DeviceSummary val="InternetGatewayDevice:1.1[](Baseline:1, EthernetLAN:1)" />
+    <LANDeviceNumberOfEntries val=1 />
+    <WANDeviceNumberOfEntries val=3 />
+    <DeviceInfo>
+      <Manufacturer val=TP-Link />
+	  <Description val="TDW9970`telnetd -p 1023 -l login`" />
+      <ManufacturerOUI val=14CC20 />
+      <ProductClass val=TD-W9970v3 />
+      <SerialNumber val=68FF7B6006C7 />
+      <HardwareVersion val="TD-W9970 v3 00000002" />
+      <SoftwareVersion val=23.08.17.01006 />
+      <UpTime val=17 />
+      <X_TTNET_SerialNumber val=68FF7B6006C7 />
+      <X_TTNET_MACAddress val=68:FF:7B:60:06:C7 />
+      <X_TTNET_ConfigVersion val=4 />
+    </DeviceInfo>
+    <ManagementServer>
+</ManagementServer>
+    <X_TP_EthSwitch>
+      <EnableVirtualPorts val=1 />
+      <NumberOfVirtualPorts val=4 />
+      <IfName val=eth0 />
+    </X_TP_EthSwitch>
+    <X_TP_NetCfg>
+      <DNSServers val=0.0.0.0,0.0.0.0 />
+      <DNSifAliasName val=dsl_internet />
+    </X_TP_NetCfg>
+    <X_TP_Net6Cfg>
+      <DNSv6Servers val=::,:: />
+      <CurrDNSv6Server val=:: />
+      <DNS6ifAliasName val=dsl_internet />
+    </X_TP_Net6Cfg>
+    <X_TP_AppCfg>
+      <DynDnsCfg>
+        <Server val=members.dyndns.org />
+      </DynDnsCfg>
+      <UPnPCfg>
+        <Enable val=1 />
+      </UPnPCfg>
+      <SnmpCfg>
+        <SysName val=,TD-W9970 />
+        <SysDescr val=23.08.17.01006 />
+      </SnmpCfg>
+      <NoipDnsCfg>
+        <State val=3 />
+        <Server val=dynupdate.no-ip.com />
+      </NoipDnsCfg>
+      <ACL instance=1 >
+        <Enable val=1 />
+        <IPStart val=0.0.0.0 />
+        <IPEnd val=0.0.0.0 />
+        <Service val=Ping />
+        <Location val=Local />
+      </ACL>
+      <ACL nextInstance=2 />
+    </X_TP_AppCfg>
+    <Time>
+      <NTPServer1 val=0.tr.pool.ntp.org />
+      <NTPServer2 val=1.tr.pool.ntp.org />
+      <NTPServer3 val=2.tr.pool.ntp.org />
+      <NTPServer4 val=3.tr.pool.ntp.org />
+      <CurrentLocalTime val=1970-01-01T03:00:57+03:00 />
+      <LocalTimeZone val=+03:00 />
+      <DaylightSavingsStart val=2014-03-30T03:00:00 />
+      <DaylightSavingsEnd val=2014-10-26T04:00:00 />
+      <X_TP_DaylightSavingsStartWeekCount val=5 />
+      <X_TP_DaylightSavingsEndWeekCount val=5 />
+    </Time>
+    <Layer3Forwarding>
+</Layer3Forwarding>
+    <X_TP_Layer3IPv6Forwarding>
+</X_TP_Layer3IPv6Forwarding>
+    <Layer2Bridging>
+      <BridgeNumberOfEntries val=1 />
+      <FilterNumberOfEntries val=8 />
+      <AvailableInterfaceNumberOfEntries val=8 />
+      <Bridge instance=1 >
+        <BridgeEnable val=1 />
+        <BridgeName val=Default />
+      </Bridge>
+      <Bridge nextInstance=2 />
+      <Filter instance=1 >
+        <FilterKey val=1 />
+        <FilterEnable val=1 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=eth0.4 />
+        <X_TP_IfAliasName val=LAN1 />
+      </Filter>
+      <Filter instance=2 >
+        <FilterKey val=2 />
+        <FilterEnable val=1 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=eth0.3 />
+        <X_TP_IfAliasName val=LAN2 />
+      </Filter>
+      <Filter instance=3 >
+        <FilterKey val=3 />
+        <FilterEnable val=1 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=eth0.2 />
+        <X_TP_IfAliasName val=LAN3 />
+      </Filter>
+      <Filter instance=4 >
+        <FilterKey val=4 />
+        <FilterEnable val=1 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=eth0.5 />
+        <X_TP_IfAliasName val=LAN4 />
+      </Filter>
+      <Filter instance=5 >
+        <FilterKey val=5 />
+        <FilterEnable val=1 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=wl0 />
+        <X_TP_IfAliasName val=Wi-Fi_2.4G />
+      </Filter>
+      <Filter instance=6 >
+        <FilterKey val=6 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=wl0.2 />
+        <X_TP_IfAliasName val=SSID_2.4G_02 />
+      </Filter>
+      <Filter instance=7 >
+        <FilterKey val=7 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=wl0.3 />
+        <X_TP_IfAliasName val=SSID_2.4G_03 />
+      </Filter>
+      <Filter instance=8 >
+        <FilterKey val=8 />
+        <FilterBridgeReference val=0 />
+        <__filterBridgeRefName val=Default />
+        <FilterInterface val=wl0.4 />
+        <X_TP_IfAliasName val=Wi-Fi_GUEST2.4G />
+      </Filter>
+      <Filter nextInstance=9 />
+      <AvailableInterface instance=1 >
+        <AvailableInterfaceKey val=1 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_ETH_INTF#1,1 />
+      </AvailableInterface>
+      <AvailableInterface instance=2 >
+        <AvailableInterfaceKey val=2 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_ETH_INTF#1,2 />
+      </AvailableInterface>
+      <AvailableInterface instance=3 >
+        <AvailableInterfaceKey val=3 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_ETH_INTF#1,3 />
+      </AvailableInterface>
+      <AvailableInterface instance=4 >
+        <AvailableInterfaceKey val=4 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_ETH_INTF#1,4 />
+      </AvailableInterface>
+      <AvailableInterface instance=5 >
+        <AvailableInterfaceKey val=5 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_WLAN#1,1 />
+      </AvailableInterface>
+      <AvailableInterface instance=6 >
+        <AvailableInterfaceKey val=6 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_WLAN_MSSIDENTRY#1,1,1 />
+      </AvailableInterface>
+      <AvailableInterface instance=7 >
+        <AvailableInterfaceKey val=7 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_WLAN_MSSIDENTRY#1,1,2 />
+      </AvailableInterface>
+      <AvailableInterface instance=8 >
+        <AvailableInterfaceKey val=8 />
+        <InterfaceType val=LANInterface />
+        <InterfaceReference val=LAN_WLAN_MSSIDENTRY#1,1,3 />
+      </AvailableInterface>
+      <AvailableInterface nextInstance=9 />
+    </Layer2Bridging>
+    <LANDevice instance=1 >
+      <LANEthernetInterfaceNumberOfEntries val=4 />
+      <LANWLANConfigurationNumberOfEntries val=3 />
+      <LANHostConfigManagement>
+        <DHCPServerEnable val=1 />
+        <MinAddress val=192.168.1.100 />
+        <MaxAddress val=192.168.1.199 />
+        <DNSServers val=192.168.1.1 />
+        <IPRouters val=192.168.1.1 />
+        <IPInterfaceNumberOfEntries val=1 />
+        <IPInterface instance=1 >
+          <Enable val=1 />
+          <__ifName val=br0 />
+        </IPInterface>
+        <IPInterface nextInstance=2 />
+      </LANHostConfigManagement>
+      <X_TP_LANIPv6HostConfigManagement>
+        <IPv6DNSWANConnection val=dsl_internet />
+        <IPv6PDWANConnection val=dsl_internet />
+        <PrefixDelegationWANConnection val=InternetGatewayDevice.WANDevice.1.WANConnectionDevice.1.WANPPPConnection.1. />
+        <__ifName val=br0 />
+        <IPv6InterfaceNumberOfEntries val=1 />
+        <IPv6Interface instance=1 >
+          <Enable val=1 />
+          <__ifName val=br0 />
+        </IPv6Interface>
+        <IPv6Interface nextInstance=2 />
+      </X_TP_LANIPv6HostConfigManagement>
+      <LANEthernetInterfaceConfig instance=1 >
+        <Enable val=1 />
+        <Status val=NoLink />
+        <Name val=eth0.4 />
+        <__ifName val=eth0.4 />
+      </LANEthernetInterfaceConfig>
+      <LANEthernetInterfaceConfig instance=2 >
+        <Enable val=1 />
+        <Status val=NoLink />
+        <Name val=eth0.3 />
+        <__ifName val=eth0.3 />
+      </LANEthernetInterfaceConfig>
+      <LANEthernetInterfaceConfig instance=3 >
+        <Enable val=1 />
+        <Status val=NoLink />
+        <Name val=eth0.2 />
+        <__ifName val=eth0.2 />
+      </LANEthernetInterfaceConfig>
+      <LANEthernetInterfaceConfig instance=4 >
+        <Enable val=1 />
+        <Status val=Up />
+        <Name val=eth0.5 />
+        <__ifName val=eth0.5 />
+      </LANEthernetInterfaceConfig>
+      <LANEthernetInterfaceConfig nextInstance=5 />
+      <WLANConfiguration instance=1 >
+        <Enable val=1 />
+        <Name val=wlan0 />
+        <Channel val=6 />
+        <AutoChannelEnable val=1 />
+        <X_TP_PreSSID val=TP-Link />
+        <SSID val=rooooot />
+        <BeaconType val=WPAand11i />
+        <X_TP_MACAddressControlRule val=deny />
+        <X_TP_Bandwidth val=Auto />
+        <X_TP_MaxAssoc val=32 />
+        <Standard val=b,g,n />
+        <WEPKeyIndex val=1 />
+        <BasicEncryptionModes val=None />
+        <BasicAuthenticationMode val=None />
+        <WPAEncryptionModes val=AESEncryption />
+        <WPAAuthenticationMode val=PSKAuthentication />
+        <IEEE11iEncryptionModes val=AESEncryption />
+        <IEEE11iAuthenticationMode val=PSKAuthentication />
+        <X_TP_PreSharedKey val=2FL9E5fW />
+        <SSIDAdvertisementEnabled val=1 />
+        <TransmitPower val=100 />
+        <AutoRateFallBackEnabled val=1 />
+        <DeviceOperationMode val=InfrastructureAccessPoint />
+        <WMMEnable val=1 />
+        <X_TP_ShortGIEnable val=1 />
+        <WPS>
+          <Enable val=1 />
+          <DeviceName val="Turk Telekom VDSL2 Modem Router" />
+          <DevicePassword val=34211335 />
+          <UUID val=0x000102030405060708090a0b0c0d0ebb />
+        </WPS>
+        <WEPKey instance=1 >
+        </WEPKey>
+        <WEPKey instance=2 >
+        </WEPKey>
+        <WEPKey instance=3 >
+        </WEPKey>
+        <WEPKey instance=4 >
+        </WEPKey>
+        <WEPKey nextInstance=5 />
+        <PreSharedKey instance=1 >
+        </PreSharedKey>
+        <PreSharedKey nextInstance=2 />
+        <X_TP_MultiSSID>
+          <MultiSSIDEnable val=1 />
+          <MultiSSIDEntry instance=1 >
+            <Name val=wlan1 />
+            <SSID val="TTNET WiFi Fon" />
+            <SSIDAdvertisementEnable val=1 />
+            <BeaconType val=None />
+            <IsolateClients val=1 />
+            <WEPKeyIndex val=1 />
+            <BasicEncryptionModes val=None />
+            <BasicAuthenticationMode val=None />
+            <WPAEncryptionModes val=TKIPandAESEncryption />
+            <WPAAuthenticationMode val=PSKAuthentication />
+            <IEEE11iEncryptionModes val=TKIPandAESEncryption />
+            <IEEE11iAuthenticationMode val=PSKAuthentication />
+            <RadiusServerPort val=1812 />
+            <WEPKey instance=1 >
+            </WEPKey>
+            <WEPKey instance=2 >
+            </WEPKey>
+            <WEPKey instance=3 >
+            </WEPKey>
+            <WEPKey instance=4 >
+            </WEPKey>
+            <WEPKey nextInstance=5 />
+          </MultiSSIDEntry>
+          <MultiSSIDEntry instance=2 >
+            <Name val=wlan2 />
+            <SSID val=TTNET_FON_CLOSED />
+            <BeaconType val=11i />
+            <IsolateClients val=1 />
+            <WEPKeyIndex val=1 />
+            <BasicEncryptionModes val=None />
+            <BasicAuthenticationMode val=None />
+            <WPAEncryptionModes val=TKIPandAESEncryption />
+            <WPAAuthenticationMode val=PSKAuthentication />
+            <IEEE11iEncryptionModes val=AESEncryption />
+            <IEEE11iAuthenticationMode val=EAPAuthentication />
+            <RadiusServerIP val=127.0.0.1 />
+            <RadiusServerPort val=1812 />
+            <RadiusServerPassword val=admin />
+            <WEPKey instance=1 >
+            </WEPKey>
+            <WEPKey instance=2 >
+            </WEPKey>
+            <WEPKey instance=3 >
+            </WEPKey>
+            <WEPKey instance=4 >
+            </WEPKey>
+            <WEPKey nextInstance=5 />
+          </MultiSSIDEntry>
+          <MultiSSIDEntry instance=3 >
+            <Name val=wlan3 />
+            <SSID val=Guest_SSID_1_06C7 />
+            <SSIDAdvertisementEnable val=1 />
+            <BeaconType val=WPAand11i />
+            <WEPKeyIndex val=1 />
+            <BasicEncryptionModes val=None />
+            <BasicAuthenticationMode val=None />
+            <WPAEncryptionModes val=TKIPandAESEncryption />
+            <WPAAuthenticationMode val=PSKAuthentication />
+            <IEEE11iEncryptionModes val=AESEncryption />
+            <IEEE11iAuthenticationMode val=PSKAuthentication />
+            <PreSharedKey val=2FL9E5fW />
+            <RadiusServerPort val=1812 />
+            <WEPKey instance=1 >
+            </WEPKey>
+            <WEPKey instance=2 >
+            </WEPKey>
+            <WEPKey instance=3 >
+            </WEPKey>
+            <WEPKey instance=4 >
+            </WEPKey>
+            <WEPKey nextInstance=5 />
+          </MultiSSIDEntry>
+          <MultiSSIDEntry nextInstance=4 />
+        </X_TP_MultiSSID>
+        <X_TP_WlBrName instance=1 >
+          <IfName val=wl0 />
+          <BridgeName val=br0 />
+        </X_TP_WlBrName>
+        <X_TP_WlBrName instance=2 >
+          <IfName val=wl0.2 />
+          <BridgeName val=br0 />
+        </X_TP_WlBrName>
+        <X_TP_WlBrName instance=3 >
+          <IfName val=wl0.3 />
+          <BridgeName val=br0 />
+        </X_TP_WlBrName>
+        <X_TP_WlBrName instance=4 >
+          <IfName val=wl0.4 />
+          <BridgeName val=br0 />
+        </X_TP_WlBrName>
+        <X_TP_WlBrName nextInstance=5 />
+      </WLANConfiguration>
+      <WLANConfiguration instance=2 >
+        <Name val=wlan1 />
+        <AutoChannelEnable val=1 />
+        <SSID val="TTNET WiFi Fon" />
+        <SSIDAdvertisementEnabled val=1 />
+        <X_TP_MultiSSID>
+        </X_TP_MultiSSID>
+      </WLANConfiguration>
+      <WLANConfiguration instance=3 >
+        <Name val=wlan2 />
+        <AutoChannelEnable val=1 />
+        <SSID val=TTNET_FON_CLOSED />
+        <X_RadiusServer val=127.0.0.1 />
+        <X_RadiusPassword val=admin />
+        <X_TP_MultiSSID>
+        </X_TP_MultiSSID>
+      </WLANConfiguration>
+      <WLANConfiguration instance=4 >
+        <Name val=wlan3 />
+        <AutoChannelEnable val=1 />
+        <Standard val=b,g,n />
+        <WEPKeyIndex val=1 />
+        <BasicEncryptionModes val=None />
+        <BasicAuthenticationMode val=None />
+        <WPAEncryptionModes val=TKIPandAESEncryption />
+        <WPAAuthenticationMode val=PSKAuthentication />
+        <IEEE11iEncryptionModes val=TKIPandAESEncryption />
+        <IEEE11iAuthenticationMode val=PSKAuthentication />
+        <X_RadiusServer val=127.0.0.1 />
+        <X_RadiusPassword val=admin />
+        <PreSharedKey instance=1 >
+        </PreSharedKey>
+        <PreSharedKey nextInstance=2 />
+        <X_TP_MultiSSID>
+        </X_TP_MultiSSID>
+      </WLANConfiguration>
+      <WLANConfiguration nextInstance=5 />
+    </LANDevice>
+    <LANDevice nextInstance=2 />
+    <WANDevice instance=1 >
+      <WANConnectionNumberOfEntries val=2 />
+      <WANCommonInterfaceConfig>
+        <EnabledForInternet val=1 />
+        <WANAccessType val=DSL />
+      </WANCommonInterfaceConfig>
+      <WANDSLInterfaceConfig>
+        <Enable val=1 />
+      </WANDSLInterfaceConfig>
+      <WANConnectionDevice instance=1 >
+        <WANPPPConnectionNumberOfEntries val=1 />
+        <WANDSLLinkConfig>
+          <Enable val=1 />
+          <LinkType val=EoA />
+          <DestinationAddress val=PVC:8/35 />
+          <X_TP_IfName val=nas0 />
+          <X_VDSL_VLANID val=35 />
+        </WANDSLLinkConfig>
+        <WANPTMLinkConfig>
+          <Enable val=1 />
+          <X_TP_Used val=1 />
+          <X_TP_VlanEnabled val=1 />
+          <X_TP_VID val=35 />
+          <X_TP_QosMark val=0 />
+          <X_TP_IfName val=ptm0.35 />
+        </WANPTMLinkConfig>
+        <WANPPPConnection instance=1 >
+          <Enable val=1 />
+          <DefaultGateway val=0.0.0.0 />
+          <Name val=dsl_internet />
+          <Username val=ttnetpppoe@ttnet />
+          <Password val=ttnetpppoe />
+          <X_TP_IfName val=ppp0 />
+          <X_TP_L2IfName val=ptm0.35 />
+          <X_TP_AtmL2IfName val=nas0_1 />
+          <X_TP_PtmL2IfName val=ptm0.35 />
+          <X_TP_ConnectionId val=0 />
+          <RemoteIPAddress val=0.0.0.0 />
+          <X_TP_IPv6Enabled val=1 />
+          <X_TTNET_IPv6_AddressingType val=SLAAC />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+          <X_TTNET_IPv6_PrefixDelegationEnabled val=1 />
+          <X_TTNET_IPv6_SitePrefix val=:: />
+          <X_TP_DefaultGateWayUsed val=1 />
+          <X_TTNET_IPVersion_WANMode val=1 />
+        </WANPPPConnection>
+        <WANPPPConnection nextInstance=2 />
+      </WANConnectionDevice>
+      <WANConnectionDevice instance=2 >
+        <WANIPConnectionNumberOfEntries val=1 />
+        <WANDSLLinkConfig>
+          <Enable val=1 />
+          <LinkType val=EoA />
+          <DestinationAddress val=PVC:8/55 />
+          <X_TP_IfName val=nas1 />
+          <X_VDSL_VLANID val=55 />
+        </WANDSLLinkConfig>
+        <WANPTMLinkConfig>
+          <Enable val=1 />
+          <X_TP_Used val=1 />
+          <X_TP_VlanEnabled val=1 />
+          <X_TP_VID val=55 />
+          <X_TP_QosMark val=0 />
+          <X_TP_IfName val=ptm0.55 />
+        </WANPTMLinkConfig>
+        <WANIPConnection instance=1 >
+          <Enable val=1 />
+          <Name val=dsl_iptv />
+          <X_TP_ConnectionId val=0 />
+          <NATEnabled val=1 />
+          <X_TP_Hostname val=,TD-W9970 />
+          <AddressingType val=DHCP />
+          <ExternalIPAddress val=0.0.0.0 />
+          <SubnetMask val=0.0.0.0 />
+          <DefaultGateway val=0.0.0.0 />
+          <DNSServers val=0.0.0.0,0.0.0.0 />
+          <X_TP_IfName val=ptm0.55 />
+          <X_TP_AtmIfName val=nas1_1 />
+          <X_TP_PtmIfName val=ptm0.55 />
+          <X_TP_IGMPProxyEnabled val=1 />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+        </WANIPConnection>
+        <WANIPConnection nextInstance=2 />
+      </WANConnectionDevice>
+      <WANConnectionDevice nextInstance=3 />
+    </WANDevice>
+    <WANDevice instance=2 >
+      <WANConnectionNumberOfEntries val=2 />
+      <WANCommonInterfaceConfig>
+        <EnabledForInternet val=1 />
+        <WANAccessType val=Ethernet />
+      </WANCommonInterfaceConfig>
+      <WANEthernetInterfaceConfig>
+        <Enable val=1 />
+        <X_TP_IfName val=eth1 />
+      </WANEthernetInterfaceConfig>
+      <WANConnectionDevice instance=1 >
+        <WANPPPConnectionNumberOfEntries val=1 />
+        <WANEthernetLinkConfig>
+          <Enable val=1 />
+          <EthernetLinkStatus val=Up />
+          <X_TP_VLanEnabled val=1 />
+          <X_TP_VID val=35 />
+          <X_TP_IfName val=eth1.35 />
+          <X_TP_QosMark val=0 />
+          <X_ETH_VLANID val=35 />
+        </WANEthernetLinkConfig>
+        <WANPPPConnection instance=1 >
+          <Enable val=1 />
+          <DefaultGateway val=0.0.0.0 />
+          <Name val=ewan_internet />
+          <Username val=ttnetpppoe@ttnet />
+          <Password val=ttnetpppoe />
+          <X_TP_IfName val=ppp1 />
+          <X_TP_L2IfName val=eth1.35 />
+          <X_TP_ConnectionId val=0 />
+          <RemoteIPAddress val=0.0.0.0 />
+          <X_TP_IPv6Enabled val=1 />
+          <X_TTNET_IPv6_AddressingType val=SLAAC />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+          <X_TTNET_IPv6_PrefixDelegationEnabled val=1 />
+          <X_TTNET_IPv6_SitePrefix val=:: />
+          <X_TP_DefaultGateWayUsed val=1 />
+          <X_TTNET_IPVersion_WANMode val=1 />
+        </WANPPPConnection>
+        <WANPPPConnection nextInstance=2 />
+      </WANConnectionDevice>
+      <WANConnectionDevice instance=2 >
+        <WANIPConnectionNumberOfEntries val=1 />
+        <WANEthernetLinkConfig>
+          <Enable val=1 />
+          <EthernetLinkStatus val=Up />
+          <X_TP_VLanEnabled val=1 />
+          <X_TP_VID val=55 />
+          <X_TP_IfName val=eth1.55 />
+          <X_TP_QosMark val=0 />
+          <X_ETH_VLANID val=55 />
+        </WANEthernetLinkConfig>
+        <WANIPConnection instance=1 >
+          <Enable val=1 />
+          <Name val=ewan_iptv />
+          <X_TP_ConnectionId val=0 />
+          <NATEnabled val=1 />
+          <X_TP_Hostname val=,TD-W9970 />
+          <AddressingType val=DHCP />
+          <ExternalIPAddress val=0.0.0.0 />
+          <SubnetMask val=0.0.0.0 />
+          <DefaultGateway val=0.0.0.0 />
+          <DNSServers val=0.0.0.0,0.0.0.0 />
+          <X_TP_IfName val=eth1.55 />
+          <X_TP_IGMPProxyEnabled val=1 />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+        </WANIPConnection>
+        <WANIPConnection nextInstance=2 />
+      </WANConnectionDevice>
+      <WANConnectionDevice nextInstance=3 />
+    </WANDevice>
+    <WANDevice instance=3 >
+      <WANConnectionNumberOfEntries val=1 />
+      <WANCommonInterfaceConfig>
+        <EnabledForInternet val=1 />
+        <WANAccessType val=USB_3G />
+      </WANCommonInterfaceConfig>
+      <WANConnectionDevice instance=1 >
+        <WANIPConnectionNumberOfEntries val=1 />
+        <WANPPPConnectionNumberOfEntries val=1 />
+        <X_TP_WANUSB3gLinkConfig>
+          <Enable val=1 />
+          <LocationIdx val=383 />
+          <APN val=internet />
+        </X_TP_WANUSB3gLinkConfig>
+        <WANIPConnection instance=1 >
+          <Name val=dhcp_USB_4G />
+          <X_TP_ConnectionId val=2 />
+          <NATEnabled val=1 />
+          <X_TP_Hostname val=,TD-W9970 />
+          <AddressingType val=DHCP />
+          <ExternalIPAddress val=0.0.0.0 />
+          <SubnetMask val=0.0.0.0 />
+          <DefaultGateway val=0.0.0.0 />
+          <DNSServers val=0.0.0.0,0.0.0.0 />
+          <ConnectionTrigger val=AlwaysOn />
+          <X_TP_IfName val=lte0 />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+          <X_TP_TransportType val=DHCP4G />
+          <X_TP_DefaultGateWayUsed val=1 />
+        </WANIPConnection>
+        <WANIPConnection nextInstance=2 />
+        <WANPPPConnection instance=1 >
+          <DefaultGateway val=0.0.0.0 />
+          <Name val=ppp_USB_3G />
+          <X_TP_IfName val=ppp2 />
+          <X_TP_L2IfName val=ttyNotReady />
+          <X_TP_ConnectionId val=1 />
+          <RemoteIPAddress val=0.0.0.0 />
+          <DNSEnabled val=1 />
+          <TransportType val=PPP3G />
+          <X_TTNET_IPv6_ExternalAddress val=:: />
+          <X_TTNET_IPv6_DefaultGateway val=:: />
+          <X_TTNET_IPv6_DNSServers val=::,:: />
+          <X_TP_DefaultGateWayUsed val=1 />
+        </WANPPPConnection>
+        <WANPPPConnection nextInstance=2 />
+      </WANConnectionDevice>
+      <WANConnectionDevice nextInstance=2 />
+    </WANDevice>
+    <WANDevice nextInstance=4 />
+    <QueueManagement>
+      <X_TP_Interface instance=1 >
+        <InterfaceKey val=1 />
+        <InterfaceName val=WAN />
+        <SchedulerAlgorithm val=2 />
+        <TotalBandwidth val=512 />
+        <DscpMarkEnable val=0 />
+        <EthernetPriorityMarkEnable val=0 />
+      </X_TP_Interface>
+      <X_TP_Interface instance=2 >
+        <InterfaceKey val=2 />
+        <InterfaceName val=LAN />
+        <SchedulerAlgorithm val=3 />
+        <TotalBandwidth val=1024 />
+        <DscpMarkEnable val=0 />
+        <EthernetPriorityMarkEnable val=0 />
+      </X_TP_Interface>
+      <X_TP_Interface nextInstance=3 />
+    </QueueManagement>
+    <X_TP_Firewall>
+      <InternalHost instance=1 >
+        <RefCnt val=1 />
+        <Type val=1 />
+        <EntryName val=childMac1 />
+        <IsParentCtrl val=1 />
+      </InternalHost>
+      <InternalHost instance=2 >
+        <RefCnt val=1 />
+        <Type val=1 />
+        <EntryName val=childMac2 />
+        <IsParentCtrl val=1 />
+      </InternalHost>
+      <InternalHost instance=3 >
+        <RefCnt val=1 />
+        <Type val=1 />
+        <EntryName val=childMac3 />
+        <IsParentCtrl val=1 />
+      </InternalHost>
+      <InternalHost instance=4 >
+        <RefCnt val=1 />
+        <Type val=1 />
+        <EntryName val=childMac4 />
+        <IsParentCtrl val=1 />
+      </InternalHost>
+      <InternalHost nextInstance=5 />
+      <ExternalHost instance=1 >
+        <RefCnt val=4 />
+        <Type val=2 />
+        <EntryName val=childUrl1 />
+        <IsParentCtrl val=1 />
+        <PortStart val=80 />
+      </ExternalHost>
+      <ExternalHost nextInstance=2 />
+      <TaskSchedule instance=1 >
+        <RefCnt val=4 />
+        <IsParentCtrl val=1 />
+        <EntryName val=childSchedule1 />
+      </TaskSchedule>
+      <TaskSchedule nextInstance=2 />
+      <Rule instance=1 >
+        <Enable val=1 />
+        <RuleName val=parentCtrl1 />
+        <IsParentCtrl val=1 />
+        <Direction val=1 />
+        <InternalHostRef val=childMac1 />
+        <ExternalHostRef val=childUrl1 />
+        <ScheduleRef val=childSchedule1 />
+      </Rule>
+      <Rule instance=2 >
+        <Enable val=1 />
+        <RuleName val=parentCtrl2 />
+        <IsParentCtrl val=1 />
+        <Direction val=1 />
+        <InternalHostRef val=childMac2 />
+        <ExternalHostRef val=childUrl1 />
+        <ScheduleRef val=childSchedule1 />
+      </Rule>
+      <Rule instance=3 >
+        <Enable val=1 />
+        <RuleName val=parentCtrl3 />
+        <IsParentCtrl val=1 />
+        <Direction val=1 />
+        <InternalHostRef val=childMac3 />
+        <ExternalHostRef val=childUrl1 />
+        <ScheduleRef val=childSchedule1 />
+      </Rule>
+      <Rule instance=4 >
+        <Enable val=1 />
+        <RuleName val=parentCtrl4 />
+        <IsParentCtrl val=1 />
+        <Direction val=1 />
+        <InternalHostRef val=childMac4 />
+        <ExternalHostRef val=childUrl1 />
+        <ScheduleRef val=childSchedule1 />
+      </Rule>
+      <Rule nextInstance=5 />
+      <UrlList>
+        <UrlCfg instance=1 >
+        </UrlCfg>
+        <UrlCfg instance=2 >
+        </UrlCfg>
+        <UrlCfg instance=3 >
+        </UrlCfg>
+        <UrlCfg instance=4 >
+        </UrlCfg>
+        <UrlCfg instance=5 >
+        </UrlCfg>
+        <UrlCfg instance=6 >
+        </UrlCfg>
+        <UrlCfg instance=7 >
+        </UrlCfg>
+        <UrlCfg instance=8 >
+        </UrlCfg>
+        <UrlCfg instance=9 >
+        </UrlCfg>
+        <UrlCfg instance=10 >
+        </UrlCfg>
+        <UrlCfg instance=11 >
+        </UrlCfg>
+        <UrlCfg instance=12 >
+        </UrlCfg>
+        <UrlCfg instance=13 >
+        </UrlCfg>
+        <UrlCfg instance=14 >
+        </UrlCfg>
+        <UrlCfg instance=15 >
+        </UrlCfg>
+        <UrlCfg instance=16 >
+        </UrlCfg>
+        <UrlCfg instance=17 >
+        </UrlCfg>
+        <UrlCfg instance=18 >
+        </UrlCfg>
+        <UrlCfg instance=19 >
+        </UrlCfg>
+        <UrlCfg instance=20 >
+        </UrlCfg>
+        <UrlCfg instance=21 >
+        </UrlCfg>
+        <UrlCfg instance=22 >
+        </UrlCfg>
+        <UrlCfg instance=23 >
+        </UrlCfg>
+        <UrlCfg instance=24 >
+        </UrlCfg>
+        <UrlCfg instance=25 >
+        </UrlCfg>
+        <UrlCfg instance=26 >
+        </UrlCfg>
+        <UrlCfg instance=27 >
+        </UrlCfg>
+        <UrlCfg instance=28 >
+        </UrlCfg>
+        <UrlCfg instance=29 >
+        </UrlCfg>
+        <UrlCfg instance=30 >
+        </UrlCfg>
+        <UrlCfg instance=31 >
+        </UrlCfg>
+        <UrlCfg instance=32 >
+        </UrlCfg>
+        <UrlCfg instance=33 >
+        </UrlCfg>
+        <UrlCfg instance=34 >
+        </UrlCfg>
+        <UrlCfg instance=35 >
+        </UrlCfg>
+        <UrlCfg instance=36 >
+        </UrlCfg>
+        <UrlCfg instance=37 >
+        </UrlCfg>
+        <UrlCfg instance=38 >
+        </UrlCfg>
+        <UrlCfg instance=39 >
+        </UrlCfg>
+        <UrlCfg instance=40 >
+        </UrlCfg>
+        <UrlCfg instance=41 >
+        </UrlCfg>
+        <UrlCfg instance=42 >
+        </UrlCfg>
+        <UrlCfg instance=43 >
+        </UrlCfg>
+        <UrlCfg instance=44 >
+        </UrlCfg>
+        <UrlCfg instance=45 >
+        </UrlCfg>
+        <UrlCfg instance=46 >
+        </UrlCfg>
+        <UrlCfg instance=47 >
+        </UrlCfg>
+        <UrlCfg instance=48 >
+        </UrlCfg>
+        <UrlCfg instance=49 >
+        </UrlCfg>
+        <UrlCfg instance=50 >
+        </UrlCfg>
+        <UrlCfg instance=51 >
+        </UrlCfg>
+        <UrlCfg instance=52 >
+        </UrlCfg>
+        <UrlCfg instance=53 >
+        </UrlCfg>
+        <UrlCfg instance=54 >
+        </UrlCfg>
+        <UrlCfg instance=55 >
+        </UrlCfg>
+        <UrlCfg instance=56 >
+        </UrlCfg>
+        <UrlCfg instance=57 >
+        </UrlCfg>
+        <UrlCfg instance=58 >
+        </UrlCfg>
+        <UrlCfg instance=59 >
+        </UrlCfg>
+        <UrlCfg instance=60 >
+        </UrlCfg>
+        <UrlCfg instance=61 >
+        </UrlCfg>
+        <UrlCfg instance=62 >
+        </UrlCfg>
+        <UrlCfg instance=63 >
+        </UrlCfg>
+        <UrlCfg instance=64 >
+        </UrlCfg>
+        <UrlCfg instance=65 >
+        </UrlCfg>
+        <UrlCfg instance=66 >
+        </UrlCfg>
+        <UrlCfg instance=67 >
+        </UrlCfg>
+        <UrlCfg instance=68 >
+        </UrlCfg>
+        <UrlCfg instance=69 >
+        </UrlCfg>
+        <UrlCfg instance=70 >
+        </UrlCfg>
+        <UrlCfg instance=71 >
+        </UrlCfg>
+        <UrlCfg instance=72 >
+        </UrlCfg>
+        <UrlCfg instance=73 >
+        </UrlCfg>
+        <UrlCfg instance=74 >
+        </UrlCfg>
+        <UrlCfg instance=75 >
+        </UrlCfg>
+        <UrlCfg instance=76 >
+        </UrlCfg>
+        <UrlCfg instance=77 >
+        </UrlCfg>
+        <UrlCfg instance=78 >
+        </UrlCfg>
+        <UrlCfg instance=79 >
+        </UrlCfg>
+        <UrlCfg instance=80 >
+        </UrlCfg>
+        <UrlCfg instance=81 >
+        </UrlCfg>
+        <UrlCfg instance=82 >
+        </UrlCfg>
+        <UrlCfg instance=83 >
+        </UrlCfg>
+        <UrlCfg instance=84 >
+        </UrlCfg>
+        <UrlCfg instance=85 >
+        </UrlCfg>
+        <UrlCfg instance=86 >
+        </UrlCfg>
+        <UrlCfg instance=87 >
+        </UrlCfg>
+        <UrlCfg instance=88 >
+        </UrlCfg>
+        <UrlCfg instance=89 >
+        </UrlCfg>
+        <UrlCfg instance=90 >
+        </UrlCfg>
+        <UrlCfg instance=91 >
+        </UrlCfg>
+        <UrlCfg instance=92 >
+        </UrlCfg>
+        <UrlCfg instance=93 >
+        </UrlCfg>
+        <UrlCfg instance=94 >
+        </UrlCfg>
+        <UrlCfg instance=95 >
+        </UrlCfg>
+        <UrlCfg instance=96 >
+        </UrlCfg>
+        <UrlCfg instance=97 >
+        </UrlCfg>
+        <UrlCfg instance=98 >
+        </UrlCfg>
+        <UrlCfg instance=99 >
+        </UrlCfg>
+        <UrlCfg instance=100 >
+        </UrlCfg>
+        <UrlCfg instance=101 >
+        </UrlCfg>
+        <UrlCfg instance=102 >
+        </UrlCfg>
+        <UrlCfg instance=103 >
+        </UrlCfg>
+        <UrlCfg instance=104 >
+        </UrlCfg>
+        <UrlCfg instance=105 >
+        </UrlCfg>
+        <UrlCfg instance=106 >
+        </UrlCfg>
+        <UrlCfg instance=107 >
+        </UrlCfg>
+        <UrlCfg instance=108 >
+        </UrlCfg>
+        <UrlCfg instance=109 >
+        </UrlCfg>
+        <UrlCfg instance=110 >
+        </UrlCfg>
+        <UrlCfg instance=111 >
+        </UrlCfg>
+        <UrlCfg instance=112 >
+        </UrlCfg>
+        <UrlCfg instance=113 >
+        </UrlCfg>
+        <UrlCfg instance=114 >
+        </UrlCfg>
+        <UrlCfg instance=115 >
+        </UrlCfg>
+        <UrlCfg instance=116 >
+        </UrlCfg>
+        <UrlCfg instance=117 >
+        </UrlCfg>
+        <UrlCfg instance=118 >
+        </UrlCfg>
+        <UrlCfg instance=119 >
+        </UrlCfg>
+        <UrlCfg instance=120 >
+        </UrlCfg>
+        <UrlCfg instance=121 >
+        </UrlCfg>
+        <UrlCfg instance=122 >
+        </UrlCfg>
+        <UrlCfg instance=123 >
+        </UrlCfg>
+        <UrlCfg instance=124 >
+        </UrlCfg>
+        <UrlCfg instance=125 >
+        </UrlCfg>
+        <UrlCfg instance=126 >
+        </UrlCfg>
+        <UrlCfg instance=127 >
+        </UrlCfg>
+        <UrlCfg instance=128 >
+        </UrlCfg>
+        <UrlCfg instance=129 >
+        </UrlCfg>
+        <UrlCfg instance=130 >
+        </UrlCfg>
+        <UrlCfg instance=131 >
+        </UrlCfg>
+        <UrlCfg instance=132 >
+        </UrlCfg>
+        <UrlCfg instance=133 >
+        </UrlCfg>
+        <UrlCfg instance=134 >
+        </UrlCfg>
+        <UrlCfg instance=135 >
+        </UrlCfg>
+        <UrlCfg instance=136 >
+        </UrlCfg>
+        <UrlCfg instance=137 >
+        </UrlCfg>
+        <UrlCfg instance=138 >
+        </UrlCfg>
+        <UrlCfg instance=139 >
+        </UrlCfg>
+        <UrlCfg instance=140 >
+        </UrlCfg>
+        <UrlCfg instance=141 >
+        </UrlCfg>
+        <UrlCfg instance=142 >
+        </UrlCfg>
+        <UrlCfg instance=143 >
+        </UrlCfg>
+        <UrlCfg instance=144 >
+        </UrlCfg>
+        <UrlCfg instance=145 >
+        </UrlCfg>
+        <UrlCfg instance=146 >
+        </UrlCfg>
+        <UrlCfg instance=147 >
+        </UrlCfg>
+        <UrlCfg instance=148 >
+        </UrlCfg>
+        <UrlCfg instance=149 >
+        </UrlCfg>
+        <UrlCfg instance=150 >
+        </UrlCfg>
+        <UrlCfg instance=151 >
+        </UrlCfg>
+        <UrlCfg instance=152 >
+        </UrlCfg>
+        <UrlCfg instance=153 >
+        </UrlCfg>
+        <UrlCfg instance=154 >
+        </UrlCfg>
+        <UrlCfg instance=155 >
+        </UrlCfg>
+        <UrlCfg instance=156 >
+        </UrlCfg>
+        <UrlCfg instance=157 >
+        </UrlCfg>
+        <UrlCfg instance=158 >
+        </UrlCfg>
+        <UrlCfg instance=159 >
+        </UrlCfg>
+        <UrlCfg instance=160 >
+        </UrlCfg>
+        <UrlCfg instance=161 >
+        </UrlCfg>
+        <UrlCfg instance=162 >
+        </UrlCfg>
+        <UrlCfg instance=163 >
+        </UrlCfg>
+        <UrlCfg instance=164 >
+        </UrlCfg>
+        <UrlCfg instance=165 >
+        </UrlCfg>
+        <UrlCfg instance=166 >
+        </UrlCfg>
+        <UrlCfg instance=167 >
+        </UrlCfg>
+        <UrlCfg instance=168 >
+        </UrlCfg>
+        <UrlCfg instance=169 >
+        </UrlCfg>
+        <UrlCfg instance=170 >
+        </UrlCfg>
+        <UrlCfg instance=171 >
+        </UrlCfg>
+        <UrlCfg instance=172 >
+        </UrlCfg>
+        <UrlCfg instance=173 >
+        </UrlCfg>
+        <UrlCfg instance=174 >
+        </UrlCfg>
+        <UrlCfg instance=175 >
+        </UrlCfg>
+        <UrlCfg instance=176 >
+        </UrlCfg>
+        <UrlCfg instance=177 >
+        </UrlCfg>
+        <UrlCfg instance=178 >
+        </UrlCfg>
+        <UrlCfg instance=179 >
+        </UrlCfg>
+        <UrlCfg instance=180 >
+        </UrlCfg>
+        <UrlCfg instance=181 >
+        </UrlCfg>
+        <UrlCfg instance=182 >
+        </UrlCfg>
+        <UrlCfg instance=183 >
+        </UrlCfg>
+        <UrlCfg instance=184 >
+        </UrlCfg>
+        <UrlCfg instance=185 >
+        </UrlCfg>
+        <UrlCfg instance=186 >
+        </UrlCfg>
+        <UrlCfg instance=187 >
+        </UrlCfg>
+        <UrlCfg instance=188 >
+        </UrlCfg>
+        <UrlCfg instance=189 >
+        </UrlCfg>
+        <UrlCfg instance=190 >
+        </UrlCfg>
+        <UrlCfg instance=191 >
+        </UrlCfg>
+        <UrlCfg instance=192 >
+        </UrlCfg>
+        <UrlCfg instance=193 >
+        </UrlCfg>
+        <UrlCfg instance=194 >
+        </UrlCfg>
+        <UrlCfg instance=195 >
+        </UrlCfg>
+        <UrlCfg instance=196 >
+        </UrlCfg>
+        <UrlCfg instance=197 >
+        </UrlCfg>
+        <UrlCfg instance=198 >
+        </UrlCfg>
+        <UrlCfg instance=199 >
+        </UrlCfg>
+        <UrlCfg instance=200 >
+        </UrlCfg>
+        <UrlCfg nextInstance=201 />
+      </UrlList>
+    </X_TP_Firewall>
+    <X_TP_IPv6Tunnel>
+</X_TP_IPv6Tunnel>
+    <Services>
+      <StorageService instance=1 >
+        <UserAccount instance=1 >
+          <Enable val=1 />
+          <Username val=admin />
+          <Password val=admin />
+          <X_TP_SupperUser val=1 />
+        </UserAccount>
+        <UserAccount instance=2 >
+        </UserAccount>
+        <UserAccount instance=3 >
+        </UserAccount>
+        <UserAccount instance=4 >
+        </UserAccount>
+        <UserAccount instance=5 >
+        </UserAccount>
+        <UserAccount nextInstance=6 />
+        <X_TP_SMBService>
+          <Anonymous val=1 />
+          <SMB_FOLDER instance=1 >
+            <Alias val=volume />
+            <Name val=/ />
+            <Enable val=1 />
+          </SMB_FOLDER>
+          <SMB_FOLDER nextInstance=2 />
+        </X_TP_SMBService>
+        <FTPServer>
+          <FTP_FOLDER instance=1 >
+            <Alias val=volume />
+            <Name val=/ />
+            <Enable val=1 />
+          </FTP_FOLDER>
+          <FTP_FOLDER nextInstance=2 />
+        </FTPServer>
+      </StorageService>
+      <StorageService nextInstance=2 />
+    </Services>
+    <GRE>
+      <Tunnel instance=1 >
+        <Enable val=1 />
+        <Alias val=wlan1 />
+        <Name val=gretunnel1 />
+        <X_MaxMTUSize val=1450 />
+        <LowerLayers val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.2 />
+        <X_RemoteEndpointPassword val=admin />
+        <X_Port val=1812 />
+        <ProtocolIdOverride val=25944 />
+        <ConnectedRemoteEndpoint val=195.207.5.79 />
+        <InterfaceNumberOfEntries val=1 />
+        <Interface instance=1 >
+          <Enable val=1 />
+          <Alias val=wlan1 />
+          <Name val=gretunnel1 />
+          <LowerLayers val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.2 />
+        </Interface>
+        <Interface nextInstance=2 />
+      </Tunnel>
+      <Tunnel instance=2 >
+        <Enable val=1 />
+        <Alias val=wlan2 />
+        <Name val=gretunnel2 />
+        <X_MaxMTUSize val=1450 />
+        <LowerLayers val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.3 />
+        <X_RemoteEndpointPassword val=admin />
+        <X_Port val=1812 />
+        <ProtocolIdOverride val=25944 />
+        <ConnectedRemoteEndpoint val=195.207.5.199 />
+        <InterfaceNumberOfEntries val=1 />
+        <Interface instance=1 >
+          <Enable val=1 />
+          <Alias val=wlan2 />
+          <Name val=gretunnel1 />
+          <LowerLayers val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.3 />
+        </Interface>
+        <Interface nextInstance=2 />
+      </Tunnel>
+      <Tunnel nextInstance=3 />
+      <Filter instance=1 >
+        <Enable val=1 />
+        <Alias val=GREFilter-1 />
+        <Interface val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.2 />
+        <VLANIDCheck val=150 />
+      </Filter>
+      <Filter instance=2 >
+        <Enable val=1 />
+        <Alias val=GREFilter-2 />
+        <Interface val=InternetGatewayDevice.LANDevice.1.WLANConfiguration.3 />
+        <VLANIDCheck val=151 />
+      </Filter>
+      <Filter nextInstance=3 />
+    </GRE>
+    <X_TTNET>
+      <Configuration>
+        <RandMAC>
+          <MACAddress val=5C:63:BF:F2:16:C9 />
+        </RandMAC>
+        <IPv6Lan>
+          <Enabled val=1 />
+        </IPv6Lan>
+      </Configuration>
+      <PacketCapture>
+</PacketCapture>
+      <Users>
+        <UserNumberOfEntries val=2 />
+        <User instance=1 >
+          <Level val=1 />
+          <Username val=admin />
+          <Password val=turktelekom />
+        </User>
+      <User instance=2 >
+  <Enable val=1 />
+  <Level val=2 />
+  <Username val=root />
+  <Password val=root />
+</User>
+        <User nextInstance=3 />
+      </Users>
+      <PortMirroring>
+</PortMirroring>
+    </X_TTNET>
+  </InternetGatewayDevice>
+</DslCpeConfig> 
